@@ -2,7 +2,7 @@
 
 Business Intelligence | Data Analytics | AI for Business
 
-Mechanical Engineering professional with experience in Quality Management, process improvement, and operational performance analysis.
+Mechanical Engineering background with professional experience in Quality Management, process improvement, and operational performance analysis.
 I'm currently expanding my knowledge in Business Intelligence, Data Analytics, and Artificial Intelligence, focusing on how data and emerging technologies can improve business performance and support strategic decision-making.
 
 🎯 Areas of Interest
