@@ -26,6 +26,7 @@ I'm currently expanding my knowledge in Business Intelligence, Data Analytics, a
 - Statistics & Business Analytics
 - AI Applications in Business
 - Generative AI & AI-powered Business Solutions
+- Git & Github Version Control
 
 📂 Portfolio
 Here you'll find projects related to data analysis, business intelligence, operational performance, financial analysis, and practical applications of artificial intelligence in business.
